@@ -33,6 +33,16 @@ SITE_CONFIG = {
 # Publications data (sorted by date, most recent first)
 PUBLICATIONS = [
     {
+        'title': 'Unmanned Aerial Vehicle Multispectral Imagery and Machine Learning Reveal Seasonal Dynamics and Salt Marsh Decline in Vegetated Coastal Habitats',
+        'authors': 'Sergio Obrador, Gabriel Navarro, Raquel Xanxo-Prilló, Carmen B. de los Santos & <strong>Alejandro Román</strong>',
+        'journal': 'Remote Sensing',
+        'journal_logo': 'remsens_logo.png',
+        'image': 'papersergio.png',
+        'date': '2026 - Remote Sensing',
+        'doi': 'https://doi.org/10.3390/rs18244315',
+        'pdf': 'https://www.mdpi.com/2072-4292/18/24/4315'
+    },
+    {
         'title': 'Air–Sea CO2 Fluxes at Coastal Hydrothermal Vents in Deception Island (Antarctica)',
         'authors': 'Óscar A. Caballero-Martínez, Silvia Amaya-Vías, Oleg Belyaev, <strong>Alejandro Román</strong>, Susana Flecha, I. Emma Huertas, Gabriel Navarro, Antonio Tovar-Sánchez, Manuel Díez-Minguito',
         'journal': 'Journal of Geophysical Research: Oceans',
@@ -523,7 +533,7 @@ for _i, _cat in enumerate(_MEDIA_CATEGORIES):
 
 # Category mapping for publications
 _PUB_CATEGORIES = [
-    'Polar', 'Ocean Color', 'Radiometry', 'Polar', 'Ocean Color', 'Ocean Color', 'Emergencies', 'Polar', 'Polar', 'Emergencies', 'Polar', 'Coastal Ecology', 'Coastal Ecology',
+    'Coastal Ecology', 'Polar', 'Ocean Color', 'Radiometry', 'Polar', 'Ocean Color', 'Ocean Color', 'Emergencies', 'Polar', 'Polar', 'Emergencies', 'Polar', 'Coastal Ecology', 'Coastal Ecology',
     'AI', 'Coastal Ecology', 'Coastal Ecology', 'Polar', 'Ocean Color',
     'Polar', 'Coastal Ecology', 'Ocean Color', 'Ocean Color', 'Coastal Ecology',
     'Polar', 'Emergencies', 'Emergencies', 'Polar', 'Coastal Ecology'
